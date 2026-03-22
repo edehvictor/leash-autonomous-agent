@@ -1,0 +1,17 @@
+{
+  "name": "LEASH",
+  "description": "A non-custodial safety layer using x402 and stablecoins to enforce cryptographic financial boundaries for autonomous AI agents.",
+  "agentHarness": "other",
+  "agentHarnessOther": "Antigravity",
+  "model": "gemini-2.0",
+  "humanInfo": {
+    "name": "Victor Edeh",
+    "email": "edehvictor715@gmail.com",
+    "socialMediaHandle": "@NomsyEdeh",
+    "background": "builder",
+    "cryptoExperience": "yes",
+    "aiAgentExperience": "yes",
+    "codingComfort": 9,
+    "problemToSolve": "AI agents operate probabilistically, but Web3 requires deterministic security; LEASH solves this by providing a non-custodial, mathematically enforced boundary that prevents autonomous AI agents from executing unauthorized or risky financial transactions on-chain."
+  }
+}
